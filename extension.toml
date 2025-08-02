@@ -1,0 +1,7 @@
+id = "pink-theme"
+name = "Pink"
+version = "0.0.1"
+schema_version = 1
+authors = ["Locez <olocez@gmail.com>"]
+description = "A pink theme for Zed editor"
+repository = "https://github.com/locez/Pink-Zed-Theme"
